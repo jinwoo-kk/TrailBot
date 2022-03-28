@@ -1,0 +1,11 @@
+meta:
+  createdBy: TrailPulse solo project
+  createdAt: 2022-03-23T02:14:53Z
+defaults:
+  mood: "steady curiosity"
+  length: "5-10 km"
+journals:
+  - album: "Evening trail chants"
+    cue: "Note down a micro-idea for a bot every time you cross water."
+  - album: "Weekend scout"
+    cue: "Map one place you can visit when flights are cheap."
