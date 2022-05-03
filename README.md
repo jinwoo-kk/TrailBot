@@ -15,3 +15,4 @@ TrailPulse is a solo exploration bot that imagines trails, records curated notes
 1. Sketch out the data model.
 2. Build the CLI generator.
 3. Introduce REST endpoints and sample data.
+4. Keep a personal journal of generated trail ideas.
