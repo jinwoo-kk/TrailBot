@@ -5,8 +5,7 @@ const trailSeed = [
     region: 'Cascade Rim',
     mood: 'steamy tech camp',
     length: '6 miles',
-    notes: 'Rusty railings, leftover bitcoin stickers, sunrise ping pong.
-'
+    notes: 'Rusty railings, leftover bitcoin stickers, sunrise ping pong.'
   },
   {
     slug: 'river-loom',
@@ -14,8 +13,7 @@ const trailSeed = [
     region: 'Adirondack fringe',
     mood: 'low-key research hike',
     length: '9 km',
-    notes: 'Moody river babble, soft moss, quick ledger scribbles.
-'
+    notes: 'Moody river babble, soft moss, quick ledger scribbles.'
   },
   {
     slug: 'aurora-sprint',
@@ -23,8 +21,7 @@ const trailSeed = [
     region: 'Northern portal',
     mood: 'crypto-iced sprint',
     length: '3.4 miles',
-    notes: 'Short daytrip, Northern lights plus metaphorical courage.
-'
+    notes: 'Short daytrip, Northern lights plus metaphorical courage.'
   }
 ];
 
